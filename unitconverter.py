@@ -1,13 +1,14 @@
 #ui
 print("asdasdasd:")
-print("1: celcius a farenheit")
-print("2: celcius a kelvin")
-print("3: farenheit a celcius")
-print("4: farenheit a kelvin")
-print("5: kelvin a celcius")
-print("6: kelvin a farenheit")
+
 
 while True:
+    print("1: celcius a farenheit")
+    print("2: celcius a kelvin")
+    print("3: farenheit a celcius")
+    print("4: farenheit a kelvin")
+    print("5: kelvin a celcius")
+    print("6: kelvin a farenheit")
     option = input("Seleccione una opcion: ")
     
     if option == "1": 
@@ -41,4 +42,4 @@ while True:
         print(f"{a}° en kelvin es {farenheit} en farenheit")
         
     else:
-        print("Opción no válida. Por favor intente de nuevo.")
+        print("mae di ponga algo que si sirva no? manda huevo")
